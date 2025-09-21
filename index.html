@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translator</title>
+    <link rel="stylesheet" href="styling/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+      <div class="main d-flex justify-content-center align-items-center vh-100 bg-secondary">
+        <form class="translator bg-black d-flex flex-column align-items-center justify-content-center gap-2 p-5">
+            <h4 class="fs-2 text-light bg-primary rounded " >Translator App</h4>
+            <div class="translation-section d-flex flex-column flex-md-row justify-content-evenly align-items-center gap-3 p-2 ">
+                <textarea name="from" id="from" cols="20" rows="9" class=" bg-secondary p-3 bg-opacity-75  border-light border-1 text-light"></textarea>
+                <textarea name="to" id="to" cols="20" rows="9" class="bg-secondary p-3 bg-opacity-25  border-light text-light" readonly></textarea>
+            </div>
+                <div class="langs d-flex justify-content-between gap-2 w-100">
+                    <select class=" select-from bg-secondary p-1 rounded">
+                        
+                        
+                    </select>
+
+                    <i class="fa-solid fa-shuffle text-light bg-danger p-2 btn"></i>
+                    <select class=" bg-secondary select-from  p-1 rounded"></select>
+
+                </div>
+
+                <button class="bg-dark border border-primary rounded text-primary p-2 mt-2 translate-button" type="button">
+                    Translate
+                </button>
+
+
+        </form>
+      </div>
+    
+
+    <script src="js/main.js"></script>
+</body>
+</html>
